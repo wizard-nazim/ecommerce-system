@@ -21,7 +21,6 @@ builder.Services.AddDbContext<StoreContext>(opt =>
 // -----------------
 // Identity Services
 // -----------------
-// Add Identity services (UserManager, RoleManager) if not added yet
 builder.Services.AddIdentityCore<API.Entities.User>(options =>
 {
     options.Password.RequireDigit = true;
@@ -149,7 +148,7 @@ using (var scope = app.Services.CreateScope())
 
     await context.Database.MigrateAsync();
 
-    // Seed Roles if they don't exist
+
     if (!await roleManager.RoleExistsAsync("Member"))
         await roleManager.CreateAsync(new Role { Name = "Member" });
 

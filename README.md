@@ -55,7 +55,7 @@ Includes full user authentication, basket, checkout flow with **simulated paymen
 
 
 ### Backend Structure:
-
+```
 backend/
 ├── Controllers/         # API endpoints
 ├── DTOs/                # Request/Response models
@@ -66,6 +66,7 @@ backend/
 ├── Extensions/          # IServiceCollection, IApplicationBuilder extensions
 ├── Helpers/             # Mapping profiles, utilities
 └── Middleware/
+```
 
 ### Security:
 Passwords hashed using ASP.NET Core Identity defaults
